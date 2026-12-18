@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# 模型权重（体积过大，不入库）
+models/
+*.safetensors
+*.bin
+*.pt
+
+# 本地运行产物
+outputs/
+checkpoints/
+*.log
+.env
+storage/
